@@ -1,79 +1,70 @@
-# California Housing Price Prediction 🏠
+# PriceWise – House Price Prediction
 
-## 📌 Project Overview
-This project focuses on predicting median house prices in California using Machine Learning. It uses the California Housing dataset and Linear Regression to estimate house values based on different housing and demographic features.
+## Project Overview
+PriceWise is a Machine Learning project that predicts California house prices using the California Housing dataset.
 
-## 🎯 Objective
-- Explore and understand the California Housing dataset.
-- Perform Exploratory Data Analysis (EDA).
-- Visualize relationships between housing features and prices.
-- Build a baseline model.
-- Train a Linear Regression model.
-- Evaluate and compare model performance.
+## Week 1 – Exploratory Data Analysis and Linear Regression
+- Loaded and explored the California Housing dataset.
+- Performed Exploratory Data Analysis (EDA).
+- Visualized relationships between housing features and prices.
+- Trained a Linear Regression model.
+- Compared model performance with a baseline.
 
-## 📊 Dataset Description
-The California Housing dataset contains:
-- 20,640 instances (rows).
-- 8 numerical input features.
-- 1 target variable (`MedHouseVal`).
+## Week 2 – Better Models and Avoiding Overfitting
 
-### Features
-| Feature | Description |
-|---|---|
-| MedInc | Median income in block group |
-| HouseAge | Median house age |
-| AveRooms | Average rooms per household |
-| AveBedrms | Average bedrooms per household |
-| Population | Block group population |
-| AveOccup | Average household members |
-| Latitude | Block group latitude |
-| Longitude | Block group longitude |
+### What I implemented
+- Decision Tree Regressor.
+- Random Forest Regressor.
+- Overfitting analysis using different tree depths.
+- 5-fold cross-validation.
+- Feature engineering using Bedroom-to-Room Ratio.
+- Feature importance visualization.
+- Model saving using Joblib.
 
-**Target:** `MedHouseVal` – Median house value, expressed in units of $100,000.
+### Overfitting Analysis
 
-## 🛠️ Technologies Used
+Experimented with Decision Tree maximum depths of 3, 5, 10 and 20.
+
+At depth 20, training error decreased significantly while testing error increased compared to depth 10, indicating overfitting.
+
+### Model Comparison
+
+| Model | Cross-validation MAE |
+|---|---:|
+| Linear Regression | 0.5291 |
+| Decision Tree | 0.4233 |
+| Random Forest | 0.3479 |
+
+### Feature Engineering
+
+Created a new feature called `Bedroom_Room_Ratio` using `AveBedrms / AveRooms`.
+
+The new feature slightly increased the cross-validation MAE, so the original Random Forest was retained.
+
+### Final Model Performance
+
+- Best Model: Random Forest Regressor
+- Final Test MAE: 0.3459
+- Week 1 Linear Regression Test MAE: 0.5332
+
+### Model Saving
+
+Saved the trained model as `price_model.joblib` using Joblib and successfully loaded it to generate predictions.
+
+## Technologies Used
 - Python
-- NumPy
 - Pandas
+- NumPy
 - Matplotlib
-- Seaborn
 - Scikit-learn
+- Joblib
 - Google Colab
 
-## ⚙️ Project Workflow
-1. Imported the required Python libraries.
-2. Loaded the California Housing dataset.
-3. Explored the dataset using Pandas.
-4. Performed Exploratory Data Analysis using histograms and scatter plots.
-5. Split the dataset into training and testing sets (80:20).
-6. Created a baseline model using the average training house price.
-7. Trained a Linear Regression model.
-8. Evaluated the model using MAE, RMSE and R² score.
-9. Visualized actual vs predicted house prices.
+## Project Files
+- PriceWise notebook
+- price_model.joblib
+- README.md
 
-## 📈 Model Evaluation Results
+## Conclusion
 
-| Evaluation Metric | Result |
-|---|---:|
-| Baseline MAE | 0.9061 |
-| Linear Regression MAE | 0.5332 |
-| RMSE | 0.7456 |
-| R² Score | 0.5758 |
-
-### Result Analysis
-The Linear Regression model achieved a lower MAE than the baseline model.
-
-The model's average absolute prediction error is approximately $53,320.
-
-The R² score of 0.5758 indicates that the model explains approximately 57.6% of the variation in house prices.
-
-## 📌 Conclusion
-This project helped me understand the fundamentals of Regression, Exploratory Data Analysis, model training and model evaluation.
-
-Linear Regression performed better than the simple average-price baseline, demonstrating that the model learned useful patterns from the dataset.
-
-## ⚠️ Dataset Limitation
-House values in the dataset are capped at $500,000. This can limit the model's ability to predict prices for higher-valued properties.
-
-## 👩‍💻 Author
-Anushka Singh
+This project helped me understand regression models, overfitting, cross-validation, feature engineering and model evaluation while improving house price prediction performance.
