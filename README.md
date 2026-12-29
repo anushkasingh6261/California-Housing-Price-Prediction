@@ -18,10 +18,12 @@ The application allows users to estimate the value of a house and compare the pr
 
 ### Week 1 Model Performance
 
-- Baseline MAE: 0.9061
-- Linear Regression MAE: 0.5332
-- RMSE: 0.7456
-- R² Score: 0.5758
+| Metric | Result |
+|---|---:|
+| Baseline MAE | 0.9061 |
+| Linear Regression MAE | 0.5332 |
+| RMSE | 0.7456 |
+| R² Score | 0.5758 |
 
 ## Week 2 – Better Models and Avoiding Overfitting
 
@@ -59,9 +61,9 @@ The new feature slightly increased the cross-validation MAE, so the original Ran
 
 ### Final Model Performance
 
-- Best Model: Random Forest Regressor
-- Final Test MAE: 0.3459
-- Week 1 Linear Regression Test MAE: 0.5332
+- **Best Model:** Random Forest Regressor
+- **Final Test MAE:** 0.3459
+- **Week 1 Linear Regression Test MAE:** 0.5332
 
 ### Model Saving
 
@@ -111,11 +113,15 @@ The application successfully generated predictions for valid inputs and displaye
 
 ### Single House Prediction
 
-![Single House Prediction](screenshots/single_prediction.png)
+![Single House Inputs](screenshots/single_inputs.png)
+
+![Single House Result](screenshots/single_result.png)
 
 ### Compare Two Houses
 
-![Compare Two Houses](screenshots/compare_houses.png)
+![Comparison Inputs](screenshots/compare_inputs.png)
+
+![Comparison Results](screenshots/compare_result.png)
 
 ## Technologies Used
 
@@ -128,14 +134,22 @@ The application successfully generated predictions for valid inputs and displaye
 - Streamlit
 - Google Colab
 
-## Project Files
+## Project Structure
 
-- `PriceWise.ipynb` – Machine Learning notebook containing data analysis, model training and evaluation.
-- `app.py` – Streamlit application.
-- `price_model.joblib` – Trained Random Forest model.
-- `requirements.txt` – Project dependencies.
-- `README.md` – Project documentation.
-- `screenshots/` – Application screenshots.
+```text
+PriceWise/
+│
+├── app.py
+├── price_model.joblib
+├── requirements.txt
+├── README.md
+│
+└── screenshots/
+    ├── single_inputs.png
+    ├── single_result.png
+    ├── compare_inputs.png
+    └── compare_result.png
+```
 
 ## Conclusion
 
