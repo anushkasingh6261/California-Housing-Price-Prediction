@@ -1,16 +1,27 @@
-# PriceWise – House Price Prediction
+# 🏡 PriceWise – House Price Prediction
 
 ## Project Overview
 
 PriceWise is a Machine Learning project that predicts California house prices using the California Housing dataset. It includes data analysis, model training, model evaluation, and an interactive Streamlit web application for house price prediction.
 
+The application allows users to estimate the value of a house and compare the predicted prices of two different houses.
+
 ## Week 1 – Exploratory Data Analysis and Linear Regression
+
+### What I implemented
 
 - Loaded and explored the California Housing dataset.
 - Performed Exploratory Data Analysis (EDA).
 - Visualized relationships between housing features and prices.
 - Trained a Linear Regression model.
 - Compared model performance with a baseline.
+
+### Week 1 Model Performance
+
+- Baseline MAE: 0.9061
+- Linear Regression MAE: 0.5332
+- RMSE: 0.7456
+- R² Score: 0.5758
 
 ## Week 2 – Better Models and Avoiding Overfitting
 
@@ -40,9 +51,11 @@ At depth 20, training error decreased significantly while testing error increase
 
 ### Feature Engineering
 
-Created a new feature called `Bedroom_Room_Ratio` using `AveBedrms / AveRooms`.
+Created a new feature called `Bedroom_Room_Ratio` using:
 
-The new feature slightly increased the cross-validation MAE, so the original Random Forest was retained.
+`AveBedrms / AveRooms`
+
+The new feature slightly increased the cross-validation MAE, so the original Random Forest model was retained.
 
 ### Final Model Performance
 
@@ -60,12 +73,25 @@ Saved the trained model as `price_model.joblib` using Joblib and successfully lo
 
 - Built an interactive web application using Streamlit.
 - Loaded the trained Random Forest model using Joblib.
-- Added input sliders for all eight housing features.
-- Generated house price predictions based on user inputs.
+- Added input sliders for all eight California Housing features.
+- Implemented Single House Prediction to estimate an individual property's value.
+- Implemented Compare Two Houses to compare the predicted values of two properties.
 - Displayed predicted house prices using Streamlit metrics.
-- Visualized house price distributions using a histogram.
-- Added input validation to prevent invalid values.
-- Handled missing model files with an informative error message.
+- Visualized California house price distributions using a histogram.
+- Displayed prediction markers on the histogram.
+- Added input validation to prevent invalid bedroom-to-room values.
+- Handled missing model files with informative error messages.
+- Used Streamlit caching to improve model and dataset loading efficiency.
+
+### Application Modes
+
+#### 1. Single House Prediction
+
+Users can adjust eight housing features and receive an estimated median house value along with its position in the price distribution.
+
+#### 2. Compare Two Houses
+
+Users can enter details for two houses, compare their estimated prices, and view the price difference between them.
 
 ### App Testing
 
@@ -81,6 +107,16 @@ Tested the application with five different input combinations.
 
 The application successfully generated predictions for valid inputs and displayed a warning for invalid bedroom-to-room values.
 
+## Application Screenshots
+
+### Single House Prediction
+
+![Single House Prediction](screenshots/single_prediction.png)
+
+### Compare Two Houses
+
+![Compare Two Houses](screenshots/compare_houses.png)
+
 ## Technologies Used
 
 - Python
@@ -94,21 +130,24 @@ The application successfully generated predictions for valid inputs and displaye
 
 ## Project Files
 
-- PriceWise notebook
-- `app.py` – Streamlit application
-- `price_model.joblib` – Trained Random Forest model
-- `requirements.txt` – Project dependencies
-- `README.md` – Project documentation
+- `PriceWise.ipynb` – Machine Learning notebook containing data analysis, model training and evaluation.
+- `app.py` – Streamlit application.
+- `price_model.joblib` – Trained Random Forest model.
+- `requirements.txt` – Project dependencies.
+- `README.md` – Project documentation.
+- `screenshots/` – Application screenshots.
 
 ## Conclusion
 
 This project helped me understand regression models, overfitting, cross-validation, feature engineering, model evaluation, and deployment of machine learning models through an interactive web application.
 
+Through three weeks of development, I progressed from exploring the dataset and training regression models to building and deploying an interactive house price prediction application.
+
 ## Live Demo
 
 Try the PriceWise House Price Prediction App:
 
-[Launch PriceWise App](https://california-housing-price-prediction-gzwxe2kump6bk4pspzbdhz.streamlit.app/)
+[🚀 Launch PriceWise App](https://california-housing-price-prediction-gzwxe2kump6bk4pspzbdhz.streamlit.app/)
 
 ## GitHub Repository
 
