@@ -1,9 +1,11 @@
 # PriceWise – House Price Prediction
 
 ## Project Overview
-PriceWise is a Machine Learning project that predicts California house prices using the California Housing dataset.
+
+PriceWise is a Machine Learning project that predicts California house prices using the California Housing dataset. It includes data analysis, model training, model evaluation, and an interactive Streamlit web application for house price prediction.
 
 ## Week 1 – Exploratory Data Analysis and Linear Regression
+
 - Loaded and explored the California Housing dataset.
 - Performed Exploratory Data Analysis (EDA).
 - Visualized relationships between housing features and prices.
@@ -13,6 +15,7 @@ PriceWise is a Machine Learning project that predicts California house prices us
 ## Week 2 – Better Models and Avoiding Overfitting
 
 ### What I implemented
+
 - Decision Tree Regressor.
 - Random Forest Regressor.
 - Overfitting analysis using different tree depths.
@@ -51,20 +54,52 @@ The new feature slightly increased the cross-validation MAE, so the original Ran
 
 Saved the trained model as `price_model.joblib` using Joblib and successfully loaded it to generate predictions.
 
+## Week 3 – Building a Streamlit Web Application
+
+### What I implemented
+
+- Built an interactive web application using Streamlit.
+- Loaded the trained Random Forest model using Joblib.
+- Added input sliders for all eight housing features.
+- Generated house price predictions based on user inputs.
+- Displayed predicted house prices using Streamlit metrics.
+- Visualized house price distributions using a histogram.
+- Added input validation to prevent invalid values.
+- Handled missing model files with an informative error message.
+
+### App Testing
+
+Tested the application with five different input combinations.
+
+| Test Case | Predicted House Price |
+|---|---:|
+| Test Case 1 | $242,743 |
+| Test Case 2 | $498,875 |
+| Test Case 3 | $464,836 |
+| Test Case 4 | $393,999 |
+| Test Case 5 | Validation warning displayed |
+
+The application successfully generated predictions for valid inputs and displayed a warning for invalid bedroom-to-room values.
+
 ## Technologies Used
+
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Scikit-learn
 - Joblib
+- Streamlit
 - Google Colab
 
 ## Project Files
+
 - PriceWise notebook
-- price_model.joblib
-- README.md
+- `app.py` – Streamlit application
+- `price_model.joblib` – Trained Random Forest model
+- `requirements.txt` – Project dependencies
+- `README.md` – Project documentation
 
 ## Conclusion
 
-This project helped me understand regression models, overfitting, cross-validation, feature engineering and model evaluation while improving house price prediction performance.
+This project helped me understand regression models, overfitting, cross-validation, feature engineering, model evaluation, and deployment of machine learning models through an interactive web application.
