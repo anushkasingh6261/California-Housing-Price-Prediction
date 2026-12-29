@@ -103,3 +103,13 @@ The application successfully generated predictions for valid inputs and displaye
 ## Conclusion
 
 This project helped me understand regression models, overfitting, cross-validation, feature engineering, model evaluation, and deployment of machine learning models through an interactive web application.
+
+## Live Demo
+
+Try the PriceWise House Price Prediction App:
+
+[Launch PriceWise App](https://california-housing-price-prediction-gzwxe2kump6bk4pspzbdhz.streamlit.app/)
+
+## GitHub Repository
+
+[View Source Code](https://github.com/anushkasingh6261/California-Housing-Price-Prediction)
