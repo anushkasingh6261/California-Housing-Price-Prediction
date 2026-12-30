@@ -75,25 +75,12 @@ Saved the trained model as `price_model.joblib` using Joblib and successfully lo
 
 - Built an interactive web application using Streamlit.
 - Loaded the trained Random Forest model using Joblib.
-- Added input sliders for all eight California Housing features.
-- Implemented Single House Prediction to estimate an individual property's value.
-- Implemented Compare Two Houses to compare the predicted values of two properties.
-- Displayed predicted house prices using Streamlit metrics.
-- Visualized California house price distributions using a histogram.
-- Displayed prediction markers on the histogram.
-- Added input validation to prevent invalid bedroom-to-room values.
-- Handled missing model files with informative error messages.
-- Used Streamlit caching to improve model and dataset loading efficiency.
-
-### Application Modes
-
-#### 1. Single House Prediction
-
-Users can adjust eight housing features and receive an estimated median house value along with its position in the price distribution.
-
-#### 2. Compare Two Houses
-
-Users can enter details for two houses, compare their estimated prices, and view the price difference between them.
+- Added input sliders for all eight housing features.
+- Generated house price predictions based on user inputs.
+- Displayed predicted prices using Streamlit metrics.
+- Created a histogram to visualize house price distributions.
+- Added input validation to prevent invalid values.
+- Handled missing model files with an informative error message.
 
 ### App Testing
 
@@ -107,62 +94,12 @@ Tested the application with five different input combinations.
 | Test Case 4 | $393,999 |
 | Test Case 5 | Validation warning displayed |
 
-The application successfully generated predictions for valid inputs and displayed a warning for invalid bedroom-to-room values.
+The application successfully generated predictions for valid inputs and displayed a warning for invalid inputs.
 
-## Application Screenshots
+### Live Demo
 
-### Single House Prediction
+https://california-housing-price-prediction-gzwxe2kump6bk4pspzbdhz.streamlit.app/
 
-![Single House Inputs](screenshots/single_inputs.png)
+### GitHub Repository
 
-![Single House Result](screenshots/single_result.png)
-
-### Compare Two Houses
-
-![Comparison Inputs](screenshots/compare_inputs.png)
-
-![Comparison Results](screenshots/compare_result.png)
-
-## Technologies Used
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Scikit-learn
-- Joblib
-- Streamlit
-- Google Colab
-
-## Project Structure
-
-```text
-PriceWise/
-│
-├── app.py
-├── price_model.joblib
-├── requirements.txt
-├── README.md
-│
-└── screenshots/
-    ├── single_inputs.png
-    ├── single_result.png
-    ├── compare_inputs.png
-    └── compare_result.png
-```
-
-## Conclusion
-
-This project helped me understand regression models, overfitting, cross-validation, feature engineering, model evaluation, and deployment of machine learning models through an interactive web application.
-
-Through three weeks of development, I progressed from exploring the dataset and training regression models to building and deploying an interactive house price prediction application.
-
-## Live Demo
-
-Try the PriceWise House Price Prediction App:
-
-[🚀 Launch PriceWise App](https://california-housing-price-prediction-gzwxe2kump6bk4pspzbdhz.streamlit.app/)
-
-## GitHub Repository
-
-[View Source Code](https://github.com/anushkasingh6261/California-Housing-Price-Prediction)
+https://github.com/anushkasingh6261/California-Housing-Price-Prediction
