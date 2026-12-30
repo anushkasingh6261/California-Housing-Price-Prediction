@@ -4,7 +4,7 @@
 
 PriceWise is a Machine Learning project that predicts California house prices using the California Housing dataset. It includes data analysis, model training, model evaluation, and an interactive Streamlit web application for house price prediction.
 
-The application allows users to estimate the value of a house and compare the predicted prices of two different houses.
+The application allows users to estimate the median house value of a California housing district using eight interactive input sliders.
 
 ## Week 1 – Exploratory Data Analysis and Linear Regression
 
